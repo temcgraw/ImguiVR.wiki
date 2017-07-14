@@ -9,4 +9,6 @@ Haptic feedback: vibration when mousing over UI items
 InputText: summons a virtual keyboard (must be running SteamVR in the background)
 Scrolling: right controller emulates mouse scroll wheel
 Screenshots
- 
+
+
+[Video](https://www.youtube.com/watch?v=nlwfn4HJw5E) 
